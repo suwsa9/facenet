@@ -52,14 +52,7 @@ docker build -t facenet-pipeline .
 ## Dataset layout
 
 For the Labeled Faces in the Wild (LFW) dataset used in the article, download
-the archive from the dataset host (not `www.cics.umass.edu`, which returns an
-HTML not-found page):
-
-```bash
-curl -fL --retry 3 -o lfw.tgz http://vis-www.cs.umass.edu/lfw/lfw.tgz
-gzip -t lfw.tgz
-mkdir -p data/raw
-tar -xzf lfw.tgz -C data/raw
+the archive from [Kaggle](https://www.kaggle.com/datasets/jessicali9530/lfw-dataset)
 ```
 
 The extracted archive contains `data/raw/lfw/<identity>/<image>`. Use
