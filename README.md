@@ -79,9 +79,6 @@ data/raw/
     └── image_02.jpg
 ```
 
-Use only images you have permission to process. Images without a detectable
-face are reported and skipped. Training defaults to keeping identities with
-at least 10 images so stratified train/test evaluation is possible.
 
 ## Run the pipeline
 
@@ -105,7 +102,3 @@ python predict.py path/to/photo.jpg \
 `preprocess.py` supports `--workers` and `--crop-dim`. `train_classifier.py`
 supports `--min-num-images-per-class`, `--test-size`, and `--batch-size`.
 `predict.py --top` controls how many ranked identity scores are displayed.
-
-Classifier files use Python pickle. Load only classifier files you created or
-otherwise trust; loading an untrusted pickle can execute code. The resulting
-scores are relative SVM probabilities, not a calibrated guarantee of identity.
