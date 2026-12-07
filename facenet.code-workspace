@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "facenet",
+			"path": "."
+		},
+		{
+			"name": "lfw-dataset",
+			"path": "../Downloads/lfw-dataset"
+		}
+	],
+	"settings": {}
+}

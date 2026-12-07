@@ -1,0 +1,6 @@
+tensorflow>=2.15
+numpy
+scikit-learn
+opencv-python-headless
+dlib
+requests
